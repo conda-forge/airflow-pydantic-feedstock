@@ -1,6 +1,6 @@
 context:
   name: airflow-pydantic
-  version: "1.7.5"
+  version: "1.7.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-pydantic/airflow_pydantic-${{ version }}.tar.gz
-  sha256: c2ace2460a63c62ca24fcd292d1e2b3796c20a180d3636bd63d09a2d1995189a
+  sha256: ccd13d38c13faa5a315d370340807692d96a6ca85e1da3bff880ef5edb49a65e
 
 build:
   number: 0
